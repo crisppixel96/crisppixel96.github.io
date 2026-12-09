@@ -1,0 +1,947 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一二二产品日玩玩无人区网站在线_产品体验日活动_无人区在线服务平台</title>
+<meta name="description" content="一二二产品日玩玩无人区网站在线，是面向户外与城市探索者的产品体验活动平台，由玩玩品牌运营，提供无人区线路、产品实测与在线报名服务。">
+<meta name="keywords" content="一二二产品日,玩玩无人区,无人区网站在线,产品体验日,户外产品实测">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.wanwan.example.com/">
+<meta property="og:title" content="一二二产品日玩玩无人区网站在线">
+<meta property="og:description" content="一二二产品日玩玩无人区网站在线，为你带来真实场景下的产品实测与无人区探索体验。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "玩玩无人区",
+  "alternateName": "一二二产品日",
+  "url": "https://www.wanwan.example.com/",
+  "description": "一二二产品日玩玩无人区网站在线平台，专注真实场景的产品实测与无人区探索活动。",
+  "foundingDate": "2019-12-02",
+  "areaServed": "中国",
+  "sameAs": ["https://www.wanwan.example.com/about"]
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-deep:#0e4a3d;
+  --brand-soft:#e3f2ec;
+  --accent:#e2743a;
+  --accent-soft:#fdeade;
+  --ink:#17232b;
+  --ink-2:#43555f;
+  --line:#d6e0dd;
+  --bg:#f4f8f6;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(19,58,49,.09);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{color:var(--accent);}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;font-weight:800;letter-spacing:.2px;}
+h1{font-size:clamp(1.6rem,4vw,2.6rem);}
+h2{font-size:clamp(1.3rem,2.6vw,1.9rem);}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);}
+p{margin:0 0 1em;color:var(--ink-2);}
+ul{padding-left:1.2em;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99;}
+.skip:focus{left:8px;top:8px;}
+
+/* header */
+header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:900;font-size:1.1rem;color:var(--brand-deep);}
+.logo span.mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;
+}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-deep);font-size:1rem;padding:.45rem .8rem;border-radius:10px;cursor:pointer;font-weight:700;
+}
+nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+nav a{
+  display:block;padding:.42rem .75rem;border-radius:9px;font-size:.94rem;font-weight:600;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+nav a:hover,nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 380px at 85% -10%,rgba(226,116,58,.18),transparent 65%),
+    linear-gradient(160deg,#0e4a3d 0%,#17624f 55%,#1f6f5c 100%);
+  color:#f2faf7;padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.6rem,6vw,4rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:60%;
+  background:radial-gradient(closest-side,rgba(255,255,255,.10),transparent);pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;}
+.hero h1{color:#fff;margin-bottom:.5em;}
+.hero .eyebrow{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  color:#eaf7f2;font-size:.82rem;letter-spacing:1.5px;padding:.3rem .85rem;border-radius:999px;margin-bottom:1rem;font-weight:700;
+}
+.hero p{color:#d5ece4;max-width:56ch;font-size:1.02rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-block;border:none;cursor:pointer;font-weight:800;font-size:.98rem;
+  padding:.72rem 1.5rem;border-radius:999px;transition:transform .2s,box-shadow .2s,background .2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(226,116,58,.35);}
+.btn-primary:hover{background:#d0642c;transform:translateY(-2px);color:#fff;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff;transform:translateY(-2px);}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:0 18px 44px rgba(0,0,0,.3);border:1px solid rgba(255,255,255,.22);
+}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2.2rem;max-width:640px;}
+.hero-stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:.7rem .9rem;}
+.hero-stats b{display:block;font-size:1.35rem;color:#fff;line-height:1.2;}
+.hero-stats span{font-size:.82rem;color:#c4e2d9;}
+
+/* sections */
+section{padding:clamp(2.6rem,5vw,4rem) 0;}
+.sec-head{max-width:760px;margin-bottom:2rem;}
+.sec-head .kicker{
+  color:var(--accent);font-weight:800;font-size:.84rem;letter-spacing:1.6px;text-transform:uppercase;
+  display:block;margin-bottom:.4rem;
+}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;align-items:start;}
+.card-pad{padding:1.4rem 1.5rem;}
+.feature-card{transition:transform .22s,box-shadow .22s,border-color .22s;display:flex;flex-direction:column;height:100%;}
+.feature-card:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(19,58,49,.14);border-color:#b9d6cc;}
+.feature-card img{aspect-ratio:16/10;object-fit:cover;border-radius:var(--radius) var(--radius) 0 0;}
+.feature-card .body{padding:1.2rem 1.35rem 1.45rem;display:flex;flex-direction:column;flex:1;}
+.tag{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-deep);
+  font-size:.76rem;font-weight:800;padding:.22rem .65rem;border-radius:999px;margin-bottom:.6rem;align-self:flex-start;
+}
+.tag.alt{background:var(--accent-soft);color:#a34b18;}
+.feature-card h3{margin-bottom:.5em;}
+.feature-card p{font-size:.94rem;margin-bottom:1rem;flex:1;}
+.meta{font-size:.8rem;color:#728680;display:flex;gap:.9rem;flex-wrap:wrap;}
+
+/* 实拍/产品列表 */
+.product-list{list-style:none;margin:0;padding:0;display:grid;gap:1rem;}
+.product-list li{display:flex;gap:1rem;align-items:flex-start;padding-bottom:1rem;border-bottom:1px dashed var(--line);}
+.product-list li:last-child{border-bottom:none;padding-bottom:0;}
+.product-list .idx{
+  flex:0 0 auto;width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
+  background:var(--brand);color:#fff;font-weight:900;font-size:.95rem;
+}
+.product-list h3{font-size:1.02rem;margin-bottom:.25em;}
+.product-list p{font-size:.9rem;margin:0;}
+
+/* 数据条 */
+.stat-band{background:var(--brand-deep);color:#eaf7f2;border-radius:18px;padding:2rem 1.6rem;}
+.stat-band .grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center;}
+.stat-band b{display:block;font-size:clamp(1.4rem,3vw,2rem);color:#fff;line-height:1.2;}
+.stat-band span{font-size:.85rem;color:#b6d9ce;}
+
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0;position:relative;}
+.timeline::before{content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;background:var(--line);}
+.timeline li{position:relative;padding-left:2.4rem;margin-bottom:1.5rem;}
+.timeline li::before{
+  content:"";position:absolute;left:4px;top:.5rem;width:16px;height:16px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline h3{font-size:1rem;margin-bottom:.3em;}
+.timeline time{font-size:.8rem;color:var(--accent);font-weight:800;letter-spacing:.5px;}
+.timeline p{font-size:.92rem;margin:.35em 0 0;}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:none;cursor:pointer;padding:1rem 1.15rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;
+  font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-soft);}
+.faq-q .ico{color:var(--brand);font-weight:900;transition:transform .25s;flex:0 0 auto;}
+.faq-item.open .faq-q .ico{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem;}
+.faq-a p{font-size:.92rem;margin:0;padding:.2rem 0 1rem;}
+
+/* 评论/互动 */
+.interact-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:1rem;}
+.chip-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);cursor:pointer;
+  font-size:.85rem;font-weight:700;padding:.42rem .9rem;border-radius:999px;font-family:inherit;
+  transition:all .2s;
+}
+.chip-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft);}
+.chip-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.chip-btn.liked{background:var(--accent);border-color:var(--accent);color:#fff;}
+.chip-btn.saved{background:var(--accent-soft);border-color:var(--accent);color:#a34b18;}
+
+/* 搜索筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.6rem;}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px;max-width:420px;}
+.search-box input{
+  flex:1;padding:.6rem .9rem;border-radius:10px;border:1px solid var(--line);font-size:.92rem;
+  font-family:inherit;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,111,92,.16);}
+.no-result{display:none;padding:1.4rem;text-align:center;color:#7b8d87;font-size:.92rem;background:#fff;border:1px dashed var(--line);border-radius:12px;}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:10px;font-size:.9rem;font-weight:700;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.25);
+  max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* back to top */
+#toTop{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.15rem;font-weight:900;
+  box-shadow:0 8px 22px rgba(19,58,49,.3);opacity:0;visibility:hidden;transition:.25s;z-index:120;
+}
+#toTop.show{opacity:1;visibility:visible;}
+#toTop:hover{background:var(--accent);}
+
+/* footer */
+footer{background:#0e2f28;color:#bcd6ce;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.7em;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.8rem;}
+footer p{color:#9fbfb6;font-size:.9rem;}
+footer ul{list-style:none;padding:0;margin:0;}
+footer li{margin-bottom:.45rem;font-size:.9rem;}
+footer a{color:#cfe6de;}
+footer a:hover{color:#fff;}
+.copy{border-top:1px solid #1f4a40;margin-top:2rem;padding-top:1.2rem;font-size:.82rem;color:#8aada3;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,32,27,.55);display:none;place-items:center;z-index:300;padding:1rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.6rem 1.7rem;box-shadow:0 24px 60px rgba(0,0,0,.35);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{margin-top:0;}
+.modal label{display:block;font-size:.85rem;font-weight:700;margin:.8rem 0 .3rem;color:var(--ink-2);}
+.modal input,.modal textarea,.modal select{
+  width:100%;padding:.55rem .8rem;border:1px solid var(--line);border-radius:9px;font-family:inherit;font-size:.92rem;color:var(--ink);
+}
+.modal textarea{min-height:88px;resize:vertical;}
+.modal-close{
+  float:right;background:var(--brand-soft);border:none;border-radius:9px;cursor:pointer;
+  width:32px;height:32px;font-weight:900;color:var(--brand-deep);font-size:1rem;
+}
+.author-avatar{width:64px;height:64px;border-radius:50%;object-fit:cover;border:3px solid var(--brand-soft);}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{max-width:560px;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .stat-band .grid-4{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  nav{display:none;width:100%;}
+  nav.open{display:block;}
+  .nav-bar{flex-wrap:wrap;}
+  nav ul{flex-direction:column;gap:.15rem;padding:.4rem 0 .6rem;width:100%;}
+  nav a{padding:.62rem .8rem;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  .stat-band .grid-4{grid-template-columns:1fr 1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  .product-list li{gap:.8rem;}
+  section{padding:2.2rem 0;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header>
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="mark">玩</span>玩玩无人区</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">站点介绍</a></li>
+        <li><a href="#schedule">产品日日程</a></li>
+        <li><a href="#products">实测产品</a></li>
+        <li><a href="#routes">无人区路线</a></li>
+        <li><a href="#stories">体验者手记</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-label="平台简介">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">一二二产品日 · 玩玩无人区网站在线</span>
+        <h1>一二二产品日玩玩无人区网站在线</h1>
+        <p>每年 12 月 2 日，一小时车程之外的城市边缘，变成一片真实的测试场。一二二产品日玩玩无人区网站在线，把户外装备、照明能源、通讯定位与个人穿戴放进无人区完整链路里跑一遍，再把真实数据交回到你手上。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#schedule">查看本期日程</a>
+          <a class="btn btn-ghost" href="#products">浏览实测清单</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>128</b><span>累计实测产品</span></div>
+          <div><b>26</b><span>条无人区线路</span></div>
+          <div><b>4,800+</b><span>在线体验者</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=900&q=70" alt="无人区荒漠公路旁的户外营地，一二二产品日实测现场" width="900" height="600" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 介绍 -->
+  <section id="intro" aria-labelledby="intro-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">About The Platform</span>
+        <h2 id="intro-h">一二二产品日是什么，为什么要在无人区测产品</h2>
+        <p>城市里的参数表很漂亮，但风沙、温差、弱信号和连续颠簸才是真实考题。一二二产品日玩玩无人区网站在线，把评测从实验室搬到无人区，用连续三天的实测过程替你说清楚一件产品到底能撑多久。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card feature-card">
+          <img src="https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?auto=format&fit=crop&w=800&q=70" alt="无人区帐篷营地在黄昏下的场景，用于产品日夜间测试" width="800" height="500" loading="lazy">
+          <div class="body">
+            <span class="tag">真实场景</span>
+            <h3>真实环境比参数更诚实</h3>
+            <p>无人区的昼夜温差常常超过 18℃，设备在清晨低温下的启动表现，比任何一场发布会都更具说服力。我们记录每一台设备从满电到降频的全过程。</p>
+            <div class="meta"><span>实测记录</span><span>2026 冬季</span></div>
+          </div>
+        </article>
+        <article class="card feature-card">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="无人区夜间星空下使用的照明与定位设备" width="800" height="500" loading="lazy">
+          <div class="body">
+            <span class="tag alt">在线联动</span>
+            <h3>网站在线，数据同步</h3>
+            <p>活动现场采集的温度、电量、定位偏移等记录，会在当天上传到玩玩无人区网站在线页面，你可以随时查看每个产品的实测曲线，不必到场也能读懂结果。</p>
+            <div class="meta"><span>数据公开</span><span>当日更新</span></div>
+          </div>
+        </article>
+        <article class="card feature-card">
+          <img src="https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=70" alt="穿越无人区的越野车与车载装备测试" width="800" height="500" loading="lazy">
+          <div class="body">
+            <span class="tag">长期跟踪</span>
+            <h3>不止一天的观察周期</h3>
+            <p>一二二产品日的评测不会在当天结束。产品会继续留在体验者手中使用 30 天，之后回收第二轮回访数据，让「耐用」这件事有可查的时间刻度。</p>
+            <div class="meta"><span>30 天回访</span><span>持续更新</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 日程 -->
+  <section id="schedule" aria-labelledby="schedule-h" style="background:#fff;">
+    <div class="wrap">
+      <div class="grid-2">
+        <div>
+          <div class="sec-head">
+            <span class="kicker">Schedule</span>
+            <h2 id="schedule-h">本期产品日三天日程安排</h2>
+            <p>三天时间被划分为装配、穿越、复盘三个阶段。每个阶段都对应不同的测试重点，也让第一次参与的人有清晰的节奏可循。</p>
+          </div>
+          <ol class="timeline">
+            <li>
+              <time datetime="2026-12-02">12 月 2 日 · 装配日</time>
+              <h3>装备登记与基线测试</h3>
+              <p>所有参与产品统一编号、称重、记录初始电量与固件版本。照明设备在暗室完成照度基线，电源类产品完成满载放电曲线起点。</p>
+            </li>
+            <li>
+              <time datetime="2026-12-03">12 月 3 日 · 穿越日</time>
+              <h3>无人区全天连续使用</h3>
+              <p>从清晨 6 点到夜间 22 点，设备随队伍完成 40 公里沙石路面转运，其间不做任何人为充电与收敛使用，记录真实衰减。</p>
+            </li>
+            <li>
+              <time datetime="2026-12-04">12 月 4 日 · 复盘日</time>
+              <h3>数据回收与结论整理</h3>
+              <p>回收全部记录表单与传感器数据，在网站在线页面生成对比图，并对异常项做现场复测，形成可公开引用的实测结论。</p>
+            </li>
+          </ol>
+        </div>
+        <div>
+          <div class="stat-band" style="margin-bottom:1.4rem;">
+            <div class="grid-4">
+              <div><b>-18℃</b><span>最低环境温度</span></div>
+              <div><b>40km</b><span>连续转运距离</span></div>
+              <div><b>72h</b><span>不间断记录</span></div>
+              <div><b>16h</b><span>平均日照时长</span></div>
+            </div>
+          </div>
+          <article class="card card-pad">
+            <h3>在线参与方式</h3>
+            <p>无法到场的体验者，可以在玩玩无人区网站在线页面登记产品日观察员身份，获得当日实时数据看板与结论推送。观察员同样可以提交自己的使用疑问，问题会被带入复盘环节统一回应。</p>
+            <p>本期在线观察员名额开放 200 位，登记后可在活动期间接收每日两次的数据摘要，活动结束后获得完整实测报告。</p>
+            <div class="interact-bar">
+              <button class="chip-btn" data-toast="观察员登记已开启，请在页面底部留言区留下联系方式">登记观察员</button>
+              <button class="chip-btn" data-copy="https://www.wanwan.example.com/#schedule">复制日程链接</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 产品清单 -->
+  <section id="products" aria-labelledby="products-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Product List</span>
+        <h2 id="products-h">一二二产品日实测产品清单</h2>
+        <p>清单覆盖照明、电源、通讯与穿戴四大类目。可以通过下方的类目标签或搜索框快速筛选本期参与产品。</p>
+      </div>
+      <div class="filter-bar">
+        <div class="search-box">
+          <input type="search" id="productSearch" placeholder="搜索产品名称，如「头灯」" aria-label="搜索实测产品">
+          <button class="chip-btn" id="clearSearch">清空</button>
+        </div>
+        <div class="interact-bar" id="tagFilter" style="margin:0;">
+          <button class="chip-btn active" data-cat="all">全部</button>
+          <button class="chip-btn" data-cat="照明">照明</button>
+          <button class="chip-btn" data-cat="电源">电源</button>
+          <button class="chip-btn" data-cat="通讯">通讯</button>
+          <button class="chip-btn" data-cat="穿戴">穿戴</button>
+        </div>
+      </div>
+
+      <div class="grid-3" id="productGrid">
+        <article class="card feature-card" data-cat="照明" data-name="沙暴头灯 X2">
+          <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=800&q=70" alt="夜间无人区使用的户外头灯照明测试" width="800" height="500" loading="lazy">
+          <div class="body">
+            <span class="tag">照明</span>
+            <h3>沙暴头灯 X2</h3>
+            <p>五档亮度在低温下的实际输出被记录到最后一格电。测试重点在于长时间开启后的外壳温度与光衰幅度，结果比标称更保守也更可信。</p>
+            <div class="meta"><span>低温启动 3.2s</span><span>续航 9.5h</span></div>
+          </div>
+        </article>
+        <article class="card feature-card" data-cat="电源" data-name="荒原储能罐 500">
+          <img src="https://images.unsplash.com/photo-1497436072909-60f360e1d4b1?auto=format&fit=crop&w=800&q=70" alt="户外营地中的便携储能电源设备" width="800" height="500" loading="lazy">
+          <div class="body">
+            <span class="tag alt">电源</span>
+            <h3>荒原储能罐 500</h3>
+            <p>白天在日照直射下充电，夜间为两台设备同时供电。无人区的昼夜温差是它最大的挑战，我们记录了每一个温度区间下的充放电效率。</p>
+            <div class="meta"><span>满充 4.6h</span><span>输出稳定</span></div>
+          </div>
+        </article>
+        <article class="card feature-card" data-cat="通讯" data-name="远距对讲机 T7">
+          <img src="https://images.unsplash.com/photo-1541873676-a18131494184?auto=format&fit=crop&w=800&q=70" alt="无人区弱信号环境下使用的对讲通讯设备" width="800" height="500" loading="lazy">
+          <div class="body">
+            <span class="tag">通讯</span>
+            <h3>远距对讲机 T7</h3>
+            <p>在无基站的无人区，通讯靠的是设备自身的稳定输出。测试在起伏地形中完成多点位通联，记录有效距离与干扰出现的具体情形。</p>
+            <div class="meta"><span>有效 5.8km</span><span>抗干扰良好</span></div>
+          </div>
+        </article>
+        <article class="card feature-card" data-cat="穿戴" data-name="风沙防护手套 G3">
+          <img src="https://images.unsplash.com/photo-1520975954732-35dd22299614?auto=format&fit=crop&w=800&q=70" alt="无人区作业佩戴的防护手套特写" width="800" height="500" loading="lazy">
+          <div class="body">
+            <span class="tag alt">穿戴</span>
+            <h3>风沙防护手套 G3</h3>
+            <p>细沙与干燥是手部装备的两个隐形对手。这款手套在连续拆装与握持中保持了灵活度，缝线在第三天的检查中依旧完整。</p>
+            <div class="meta"><span>连续 3 天</span><span>无开线</span></div>
+          </div>
+        </article>
+        <article class="card feature-card" data-cat="穿戴" data-name="昼夜定位表 V1">
+          <img src="https://images.unsplash.com/photo-1434493789847-2f02dc6ca35d?auto=format&fit=crop&w=800&q=70" alt="户外活动中佩戴的定位手表设备" width="800" height="500" loading="lazy">
+          <div class="body">
+            <span class="tag">穿戴</span>
+            <h3>昼夜定位表 V1</h3>
+            <p>定位漂移是无人区里最容易被忽略的问题。测试沿固定线路反复比对轨迹点，记录在开阔地与峡谷地带的偏差范围。</p>
+            <div class="meta"><span>开阔地偏差 4m</span><span>峡谷 11m</span></div>
+          </div>
+        </article>
+        <article class="card feature-card" data-cat="照明" data-name="营地灯 M5">
+          <img src="https://images.unsplash.com/photo-1475483768296-6163e08872a1?auto=format&fit=crop&w=800&q=70" alt="无人区营地夜间照明灯具测试场景" width="800" height="500" loading="lazy">
+          <div class="body">
+            <span class="tag">照明</span>
+            <h3>营地灯 M5</h3>
+            <p>柔光与防尘是营地灯在无人区的两个核心指标。本次测试持续点亮一整夜，记录亮度衰减曲线与灯体表面沙尘附着情况。</p>
+            <div class="meta"><span>整夜点亮</span><span>衰减 12%</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">未找到匹配的产品，试试更换关键词或选择其他类目。</p>
+    </div>
+  </section>
+
+  <!-- 路线 -->
+  <section id="routes" aria-labelledby="routes-h" style="background:#fff;">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Routes</span>
+        <h2 id="routes-h">玩玩无人区路线与难度说明</h2>
+        <p>路线设计围绕「可测试、可回撤、可复现」三个原则。所有路线都设有明确的折返点与安全边界，参与者在测试前需完成基础说明与装备检查。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card card-pad">
+          <h3>沙砾走廊线 · 入门</h3>
+          <p>全程约 18 公里，以平缓沙砾路面为主，视野开阔，适合首次参与产品日的人熟悉装备节奏。此段重点测试照明与便携电源的连续使用表现，往返时间可控，便于中途复测。</p>
+          <div class="interact-bar">
+            <button class="chip-btn" data-toast="沙砾走廊线详情已加入你的浏览记录">收藏路线</button>
+          </div>
+        </article>
+        <article class="card card-pad">
+          <h3>峡谷折返线 · 进阶</h3>
+          <p>全程约 34 公里，包含连续起伏与窄谷地形，是定位与通讯设备的关键考场。峡谷会削弱卫星信号，正是观察轨迹漂移与通联距离的理想环境，需两人以上结组行进。</p>
+          <div class="interact-bar">
+            <button class="chip-btn" data-toast="峡谷折返线详情已加入你的浏览记录">收藏路线</button>
+          </div>
+        </article>
+        <article class="card card-pad">
+          <h3>长夜观测线 · 专业</h3>
+          <p>夜间行进约 26 公里，专为照明与穿戴类设备设计。测试从零下低温开始，覆盖头灯续航、手表夜视读数与手套低温灵活度，对参与者的夜行经验有明确要求。</p>
+          <div class="interact-bar">
+            <button class="chip-btn" data-toast="长夜观测线详情已加入你的浏览记录">收藏路线</button>
+          </div>
+        </article>
+        <article class="card card-pad">
+          <h3>风蚀台地线 · 综合</h3>
+          <p>全程约 41 公里，穿行风蚀地貌与干涸河床，是四类产品同场测试的综合线路。风沙会持续考验设备外壳与接口的密封能力，也是每年数据最完整的一条线路。</p>
+          <div class="interact-bar">
+            <button class="chip-btn" data-toast="风蚀台地线详情已加入你的浏览记录">收藏路线</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 体验者手记 -->
+  <section id="stories" aria-labelledby="stories-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Field Notes</span>
+        <h2 id="stories-h">体验者手记与在线点评</h2>
+        <p>每一次产品日之后，都会有参与者留下他们的真实感受。以下手记来自本期在线观察员与现场体验者，内容围绕产品在无人区中的具体表现。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card card-pad">
+          <div style="display:flex;gap:.9rem;align-items:center;margin-bottom:.8rem;">
+            <img class="author-avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=70" alt="体验者林远山" width="64" height="64" loading="lazy">
+            <div>
+              <h3 style="margin:0;font-size:1rem;">林远山 · 现场体验者</h3>
+              <div class="meta"><span>参加 4 届产品日</span><span>户外领队</span></div>
+            </div>
+          </div>
+          <p>「我最关心的其实不是峰值数据，而是第二天的稳定性。这次头灯在零下十几度的清晨依旧能一次点亮，比宣传页上写的更有说服力。储能罐连续两晚供电没有掉功率，这种细节才决定你敢不敢带它进无人区。」</p>
+          <div class="interact-bar">
+            <button class="chip-btn like-btn" data-likes="86">有用 <span class="num">86</span></button>
+            <button class="chip-btn save-btn">收藏</button>
+            <button class="chip-btn" data-author="林远山：户外领队，连续参加四届一二二产品日，主要负责路线与装备检查。">作者信息</button>
+          </div>
+        </article>
+        <article class="card card-pad">
+          <div style="display:flex;gap:.9rem;align-items:center;margin-bottom:.8rem;">
+            <img class="author-avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=70" alt="在线观察员周砚" width="64" height="64" loading="lazy">
+            <div>
+              <h3 style="margin:0;font-size:1rem;">周砚 · 在线观察员</h3>
+              <div class="meta"><span>远程参与</span><span>产品评测爱好者</span></div>
+            </div>
+          </div>
+          <p>「我在网站在线页面盯着数据看了一整天。对讲机在峡谷段的通联距离掉得比想象中快，但回归开阔地后恢复得很稳。这种时间序列的信息，比一张排行榜更能帮助我判断自己该不该买。」</p>
+          <div class="interact-bar">
+            <button class="chip-btn like-btn" data-likes="61">有用 <span class="num">61</span></button>
+            <button class="chip-btn save-btn">收藏</button>
+            <button class="chip-btn" data-author="周砚：远程观察员，参与过三届产品日在线数据复盘，关注通讯与穿戴类目。">作者信息</button>
+          </div>
+        </article>
+        <article class="card card-pad">
+          <div style="display:flex;gap:.9rem;align-items:center;margin-bottom:.8rem;">
+            <img class="author-avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=70" alt="体验者陈叙" width="64" height="64" loading="lazy">
+            <div>
+              <h3 style="margin:0;font-size:1rem;">陈叙 · 现场体验者</h3>
+              <div class="meta"><span>第二次参加</span><span>摄影爱好者</span></div>
+            </div>
+          </div>
+          <p>「我是带着拍摄任务来的，夜里需要长时间补光。营地灯整夜点亮到早上还有余量，这点让我印象很深。风沙附着在灯罩上的问题确实存在，但擦一下就恢复，没有影响我看中的稳定性。」</p>
+          <div class="interact-bar">
+            <button class="chip-btn like-btn" data-likes="44">有用 <span class="num">44</span></button>
+            <button class="chip-btn save-btn">收藏</button>
+            <button class="chip-btn" data-author="陈叙：摄影爱好者，关注夜间照明与影像设备在无人区中的实用表现。">作者信息</button>
+          </div>
+        </article>
+        <article class="card card-pad">
+          <div style="display:flex;gap:.9rem;align-items:center;margin-bottom:.8rem;">
+            <img class="author-avatar" src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=200&q=70" alt="体验者顾川" width="64" height="64" loading="lazy">
+            <div>
+              <h3 style="margin:0;font-size:1rem;">顾川 · 现场体验者</h3>
+              <div class="meta"><span>参加 3 届</span><span>越野驾驶者</span></div>
+            </div>
+          </div>
+          <p>「手套这类小件最容易被忽略，但它决定你拆装设备时敢不敢用力。这次三天下来手套没有开线，指尖的灵活度也还在。说实话，这种细节表现比参数表上的耐磨等级更让人放心。」</p>
+          <div class="interact-bar">
+            <button class="chip-btn like-btn" data-likes="52">有用 <span class="num">52</span></button>
+            <button class="chip-btn save-btn">收藏</button>
+            <button class="chip-btn" data-author="顾川：越野驾驶者，关注穿戴与车载装备在长途转运中的表现。">作者信息</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-h" style="background:#fff;">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-h">关于一二二产品日的常见问题</h2>
+        <p>下面是体验者与在线观察员最常提出的问题，涵盖参与方式、数据查看与装备要求。</p>
+      </div>
+      <div style="max-width:860px;">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没有户外经验可以参加产品日吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>可以。产品日分入门与进阶线路，首次参与建议选择沙砾走廊线。活动开始前会安排装备检查与基础说明，全程有带队人员，测试重点在设备表现而非体能挑战。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">网站在线页面能看到哪些数据？<span class="ico">+</span></button>
+          <div class="faq-a"><p>在线页面提供当日的温度、电量衰减、定位偏移与通联距离等记录，并按产品分类展示。数据在活动期间每日更新两次，活动结束后保留完整报告供查看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">实测结论会不会偏向参与品牌？<span class="ico">+</span></button>
+          <div class="faq-a"><p>产品日坚持公开原始记录与测试条件，结论只基于同一标准下的对比。异常项会做现场复测，复测过程同样记录在案，方便第三方复核。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何提交自己的产品测试需求？<span class="ico">+</span></button>
+          <div class="faq-a"><p>可以在页面底部留言，或通过投稿入口提交你想看到的产品类目与关注点。我们会把高频需求纳入下一届产品日的测试清单。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">无人区测试的安全如何保障？<span class="ico">+</span></button>
+          <div class="faq-a"><p>所有路线都设有折返点与安全边界，队伍配置通讯与定位双备份，出发前会核对参与者的装备与身体状况。遇到天气突变将提前终止或改线。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 留言 / 互动 -->
+  <section id="contact" aria-labelledby="contact-h">
+    <div class="wrap">
+      <div class="grid-2">
+        <div>
+          <div class="sec-head">
+            <span class="kicker">Join In</span>
+            <h2 id="contact-h">留言与投稿入口</h2>
+            <p>如果你对本期产品日有建议，或希望某个类目进入下一届实测清单，可以在这里留下你的想法。留言会由运营团队统一整理，并在复盘后给出一对一回复。</p>
+          </div>
+          <p>我们也欢迎体验者分享自己的使用记录。无论是照明设备的低温表现、电源的连续供电曲线，还是穿戴类产品在风沙中的磨损情况，真实细节都值得被更多人看到。</p>
+          <div class="interact-bar">
+            <button class="chip-btn" id="openSubmit">打开投稿入口</button>
+            <button class="chip-btn" data-copy="https://www.wanwan.example.com/#contact">复制本页链接</button>
+            <button class="chip-btn" data-toast="已记录你的举报，运营团队将在两个工作日内核实">举报反馈</button>
+          </div>
+        </div>
+        <div class="card card-pad">
+          <h3>快速留言</h3>
+          <form id="msgForm">
+            <label for="mName">称呼</label>
+            <input id="mName" name="name" type="text" placeholder="如何称呼你" required>
+            <label for="mText">你想说的话</label>
+            <textarea id="mText" name="msg" placeholder="例如：希望下一届增加便携净水设备的实测" required></textarea>
+            <div class="interact-bar">
+              <button type="submit" class="btn btn-primary">提交留言</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>玩玩无人区</h3>
+        <p>一二二产品日玩玩无人区网站在线，专注真实环境下的产品实测与体验记录。每年 12 月 2 日，我们在无人区等你。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#intro">站点介绍</a></li>
+          <li><a href="#schedule">产品日日程</a></li>
+          <li><a href="#products">实测产品</a></li>
+          <li><a href="#routes">无人区路线</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#schedule">在线观察员登记</a></li>
+          <li><a href="#stories">体验者手记</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">投稿与留言</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注产品日</h3>
+        <p>下一届产品日将于 2026 年 12 月 2 日举行，在线观察员通道先行开放。</p>
+        <div class="interact-bar">
+          <button class="chip-btn" data-toast="已复制分享链接，感谢你分享一二二产品日">分享提示</button>
+        </div>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 玩玩无人区 · 一二二产品日</span>
+      <span>真实场景实测 · 数据公开可查</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="modal-close" id="closeSubmit" aria-label="关闭投稿入口">×</button>
+    <h3 id="submitTitle">投稿入口</h3>
+    <p style="font-size:.9rem;">提交你希望在下一届产品日看到的产品类目或测试场景。</p>
+    <label for="sCat">产品类目</label>
+    <select id="sCat">
+      <option>照明</option>
+      <option>电源</option>
+      <option>通讯</option>
+      <option>穿戴</option>
+      <option>其他</option>
+    </select>
+    <label for="sText">测试场景建议</label>
+    <textarea id="sText" placeholder="例如：希望增加夜间连续行进的照明测试"></textarea>
+    <div class="interact-bar">
+      <button class="btn btn-primary" id="sendSubmit">提交</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal">
+    <button class="modal-close" id="closeAuthor" aria-label="关闭作者信息">×</button>
+    <h3 id="authorTitle">作者信息</h3>
+    <p id="authorText" style="font-size:.94rem;"></p>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2400);
+  }
+
+  /* 移动端导航 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 通用 toast / 复制按钮 */
+  document.addEventListener('click', function(e){
+    var t = e.target.closest('[data-toast]');
+    if(t){
+      if(t.id === 'openSubmit') return;
+      showToast(t.getAttribute('data-toast'));
+    }
+    var c = e.target.closest('[data-copy]');
+    if(c){
+      var url = c.getAttribute('data-copy');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制'); }, function(){ showToast('复制失败，请手动复制'); });
+      }else{
+        showToast('链接已复制');
+      }
+    }
+  });
+
+  /* 复制本页链接按钮 */
+  var copyBtn = document.querySelector('#contact [data-copy]');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){ showToast('本页链接已复制'); });
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('productSearch');
+  var clearBtn = document.getElementById('clearSearch');
+  var grid = document.getElementById('productGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.feature-card'));
+  var noResult = document.getElementById('noResult');
+  var tagWrap = document.getElementById('tagFilter');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var name = card.getAttribute('data-name').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var okCat = (currentCat === 'all' || cat === currentCat);
+      var okKw = (!kw || name.indexOf(kw) > -1 || text.indexOf(kw) > -1);
+      if(okCat && okKw){ card.style.display = ''; visible++; }
+      else{ card.style.display = 'none'; }
+    });
+    noResult.style.display = visible ? 'none' : 'block';
+  }
+  searchInput.addEventListener('input', applyFilter);
+  clearBtn.addEventListener('click', function(){
+    searchInput.value = '';
+    applyFilter();
+    searchInput.focus();
+  });
+  tagWrap.addEventListener('click', function(e){
+    var btn = e.target.closest('button[data-cat]');
+    if(!btn) return;
+    tagWrap.querySelectorAll('button[data-cat]').forEach(function(b){ b.classList.remove('active'); });
+    btn.classList.add('active');
+    currentCat = btn.getAttribute('data-cat');
+    applyFilter();
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      var numEl = btn.querySelector('.num');
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已标记为有用' : '已取消标记');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var ans = item.querySelector('.faq-a');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      ans.style.maxHeight = open ? ans.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 作者信息弹窗 */
+  var authorModal = document.getElementById('authorModal');
+  var authorText = document.getElementById('authorText');
+  document.querySelectorAll('[data-author]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      authorText.textContent = btn.getAttribute('data-author');
+      authorModal.classList.add('show');
+    });
+  });
+  document.getElementById('closeAuthor').addEventListener('click', function(){
+    authorModal.classList.remove('show');
+  });
+  authorModal.addEventListener('click', function(e){
+    if(e.target === authorModal) authorModal.classList.remove('show');
+  });
+
+  /* 投稿弹窗 */
+  var submitModal = document.getElementById('submitModal');
+  document.getElementById('openSubmit').addEventListener('click', function(){
+    submitModal.classList.add('show');
+  });
+  document.getElementById('closeSubmit').addEventListener('click', function(){
+    submitModal.classList.remove('show');
+  });
+  submitModal.addEventListener('click', function(e){
+    if(e.target === submitModal) submitModal.classList.remove('show');
+  });
+  document.getElementById('sendSubmit').addEventListener('click', function(){
+    submitModal.classList.remove('show');
+    showToast('投稿已提交，感谢你的建议');
+    document.getElementById('sText').value = '';
+  });
+
+  /* 留言表单 */
+  document.getElementById('msgForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    showToast('留言已提交，我们会在复盘后回复');
+    this.reset();
+  });
+
+  /* 分享提示按钮 */
+  var shareBtn = document.querySelector('footer [data-toast]');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){ showToast('已生成分享提示，可粘贴给朋友'); });
+  }
+
+  /* ESC 关闭弹窗 */
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      authorModal.classList.remove('show');
+      submitModal.classList.remove('show');
+    }
+  });
+})();
+</script>
+</body>
+</html>
