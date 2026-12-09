@@ -1,0 +1,683 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>成电电影人影视免费在线看_成电电影人作品合集_成电电影人影像在线平台</title>
+<meta name="description" content="成电电影人影视免费在线看，汇集电子科技大学电影人创作的短片、纪录片与校园影像作品，免费在线观看，了解成电电影人创作故事与影像力量。">
+<meta name="keywords" content="成电电影人,影视免费在线看,成电电影人作品,校园影像,短片">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --main:#1f5f8b;
+  --main-dark:#153f5e;
+  --accent:#c9772b;
+  --accent-soft:#f2e3d1;
+  --ink:#1b2733;
+  --ink-soft:#4a5c6b;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --line:#dbe5ee;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(21,63,94,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--main);text-decoration:none}
+a:hover,a:focus{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:92%;max-width:1180px;margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,248,251,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.18rem;color:var(--main-dark);letter-spacing:.02em}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft)}
+.nav-toggle{
+  display:none;background:var(--main);color:#fff;border:0;border-radius:10px;
+  padding:.55rem .9rem;font-size:.95rem;cursor:pointer
+}
+.main-nav ul{display:flex;gap:1.35rem;list-style:none}
+.main-nav a{font-size:.95rem;color:var(--ink-soft);padding:.3rem 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+.main-nav a:hover,.main-nav a:focus{color:var(--main);border-color:var(--main)}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#153f5e 0%,#1f5f8b 55%,#2b7aa8 100%);
+  color:#fff;padding:4rem 0 3.4rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:380px;height:380px;
+  border-radius:50%;background:rgba(201,119,43,.22)
+}
+.hero-inner{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:2.3rem;line-height:1.3;letter-spacing:.01em;margin-bottom:1rem}
+.hero h1 span{color:#f6c98f}
+.hero p{color:#dbe9f4;font-size:1.02rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:1.7rem}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:50px;font-size:.95rem;font-weight:600;
+  transition:transform .2s,box-shadow .2s,background .2s;cursor:pointer;border:0
+}
+.btn-main{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(201,119,43,.35)}
+.btn-main:hover{background:#b5681f;color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.65)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+.hero-figure{position:relative;border-radius:20px;overflow:hidden;box-shadow:0 18px 42px rgba(0,0,0,.28)}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.7rem 1rem;font-size:.8rem;
+  background:linear-gradient(transparent,rgba(10,30,46,.85));color:#e8f1f7
+}
+
+/* section common */
+section{padding:3.6rem 0}
+.sec-head{max-width:46em;margin-bottom:2rem}
+.sec-head h2{font-size:1.72rem;color:var(--main-dark);line-height:1.35;margin-bottom:.6rem}
+.sec-head h2::after{content:"";display:block;width:56px;height:4px;background:var(--accent);border-radius:2px;margin-top:.7rem}
+.sec-head p{color:var(--ink-soft);font-size:.98rem}
+.bg-alt{background:#eef4f9}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;text-align:center;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.9rem;color:var(--main);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+
+/* filter + cards */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.8rem}
+.filter-bar .label{font-size:.9rem;color:var(--ink-soft);margin-right:.2rem}
+.tag{
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);
+  padding:.4rem 1rem;border-radius:50px;font-size:.88rem;cursor:pointer;transition:all .2s
+}
+.tag:hover{border-color:var(--main);color:var(--main)}
+.tag.active{background:var(--main);border-color:var(--main);color:#fff}
+.search-box{display:flex;gap:.5rem;margin-left:auto}
+.search-box input{
+  border:1px solid var(--line);border-radius:50px;padding:.45rem 1rem;font-size:.9rem;
+  width:180px;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--main);outline:none;box-shadow:0 0 0 3px rgba(31,95,139,.14)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow);
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(21,63,94,.16)}
+.card-media{position:relative;aspect-ratio:16/9;overflow:hidden;background:#dde7ef}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-media .cat{
+  position:absolute;left:.8rem;top:.8rem;background:rgba(21,63,94,.86);color:#fff;
+  font-size:.75rem;padding:.22rem .7rem;border-radius:50px;letter-spacing:.04em
+}
+.card-body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.1rem;color:var(--main-dark);line-height:1.45}
+.card-body p{font-size:.9rem;color:var(--ink-soft);flex:1}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:#6b7d8b;border-top:1px dashed var(--line);padding-top:.7rem;margin-top:.3rem}
+.like-btn{
+  background:none;border:1px solid var(--line);border-radius:50px;padding:.18rem .75rem;
+  font-size:.8rem;color:var(--ink-soft);cursor:pointer;transition:all .2s;display:inline-flex;align-items:center;gap:.3rem
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#9b5716;font-weight:600}
+.empty-tip{display:none;text-align:center;color:var(--ink-soft);padding:2.4rem 0;font-size:.95rem}
+
+/* story / timeline */
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.story-grid img{border-radius:18px;box-shadow:var(--shadow)}
+.story-text h2{font-size:1.7rem;color:var(--main-dark);margin-bottom:1rem}
+.story-text p{color:var(--ink-soft);margin-bottom:.9rem;font-size:.97rem}
+.timeline{list-style:none;border-left:3px solid var(--accent-soft);padding-left:1.4rem;margin-top:1.2rem}
+.timeline li{position:relative;padding-bottom:1.1rem}
+.timeline li::before{content:"";position:absolute;left:-1.85rem;top:.5rem;width:12px;height:12px;border-radius:50%;background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px var(--accent-soft)}
+.timeline b{color:var(--main-dark);display:block;font-size:.98rem}
+.timeline span{font-size:.88rem;color:var(--ink-soft)}
+
+/* faq */
+.faq{max-width:820px;margin:0 auto}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.9rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;
+  font-weight:600;color:var(--main-dark);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center
+}
+.faq-q::after{content:"+";font-size:1.3rem;color:var(--accent);transition:transform .25s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{padding-bottom:1rem;font-size:.93rem;color:var(--ink-soft)}
+.faq-item.open .faq-a{max-height:340px}
+
+/* comment */
+.comment-box{max-width:820px;margin:0 auto}
+.comment-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.copy-btn{background:#fff;border:1px solid var(--line);color:var(--main);border-radius:50px;padding:.5rem 1.2rem;font-size:.9rem;cursor:pointer;transition:all .2s}
+.copy-btn:hover{border-color:var(--main);background:#eaf2f8}
+.comment-list{list-style:none;display:flex;flex-direction:column;gap:.9rem}
+.comment-list li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1rem 1.2rem;font-size:.92rem;color:var(--ink-soft)}
+.comment-list b{color:var(--main-dark)}
+.comment-list .t{display:block;font-size:.78rem;color:#8595a3;margin-top:.3rem}
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:rgba(21,63,94,.95);color:#fff;padding:.7rem 1.4rem;border-radius:50px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:99
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* footer */
+.site-footer{background:var(--main-dark);color:#c8dbe9;padding:3rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.footer-grid h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+.footer-grid p,.footer-grid li{font-size:.88rem;color:#a9c5d8;line-height:1.9}
+.footer-grid ul{list-style:none}
+.footer-grid a{color:#c8dbe9}
+.footer-grid a:hover{color:#f6c98f}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;font-size:.82rem;text-align:center;color:#8fb0c8}
+.back-top{
+  position:fixed;right:20px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  background:var(--main);color:#fff;border:0;font-size:1.2rem;cursor:pointer;
+  box-shadow:0 6px 18px rgba(21,63,94,.4);opacity:0;pointer-events:none;transition:opacity .3s;z-index:80
+}
+.back-top.show{opacity:1;pointer-events:auto}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .hero h1{font-size:1.95rem}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .story-grid{grid-template-columns:1fr;gap:1.6rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(21,63,94,.12);display:none}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:0;padding:.6rem 0}
+  .main-nav a{display:block;padding:.8rem 1.4rem;border-bottom:0}
+  .header-inner{position:relative}
+  .hero{padding:2.6rem 0 2.4rem}
+  .hero h1{font-size:1.62rem}
+  .grid{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;width:auto}
+  .sec-head h2{font-size:1.4rem}
+  .stats{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.6rem 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo"><span class="dot"></span>成电电影人</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于影像</a></li>
+        <li><a href="#works">作品片单</a></li>
+        <li><a href="#story">创作故事</a></li>
+        <li><a href="#scenes">取景地图</a></li>
+        <li><a href="#faq">观看问答</a></li>
+        <li><a href="#talk">观众留言</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="heroTitle">成电电影人影视免费在线看，<span>让校园影像被更多人看见</span></h1>
+        <p>从清水河畔的操场到图书馆的深夜灯光，成电电影人用镜头记录青春、技术与理想。这里汇集成电电影人创作的短片、纪录片与实验影像，全部可以免费在线观看，一起走进属于成电电影人的影像世界。</p>
+        <div class="hero-actions">
+          <a href="#works" class="btn btn-main">进入作品片单</a>
+          <a href="#story" class="btn btn-ghost">读创作故事</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=80" alt="成电电影人在片场调试摄影机拍摄校园影像作品" loading="eager">
+        <figcaption>成电电影人校园拍摄现场 · 影像记录进行中</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="aboutTitle">成电电影人是谁：一群把爱好拍成作品的年轻人</h2>
+        <p>成电电影人不是一家传统影视公司，而是一群来自电子科技大学、热爱影像创作的师生与校友自发组成的创作群体。他们把工程思维带进镜头语言，用理工科的严谨做分镜、做声音、做后期，也把年轻人的敏感写进故事里。成电电影人的作品，常见于校园放映、影像展映与线上平台，如今通过影视免费在线看的方式，让更多观众不用出门就能与这些影像相遇。</p>
+      </div>
+      <div class="story-grid">
+        <div class="story-text">
+          <h2>从一台借来的相机开始</h2>
+          <p>最早的成电电影人，只有一台从社团借来的相机和几盏台灯。他们在宿舍走廊里拍第一支三分钟短片，用被子吸音，用自行车做轨道。也正是在这种条件有限的环境里，成电电影人形成了自己的方法：先把故事讲清楚，再谈设备。</p>
+          <p>随着成员更迭，成电电影人的创作方向逐渐清晰——科技与人的关系、校园里的微小情感、城市边缘的普通人。作品题材从剧情短片延伸到纪录影像与实验影像，制作流程也从手写场记升级为更规范的剧组协作。</p>
+          <p>今天，你可以在本页免费在线观看成电电影人的代表作品，也可以按题材筛选，快速找到自己感兴趣的那一部。</p>
+          <ul class="timeline">
+            <li><b>起步阶段</b><span>宿舍短片与社团放映，确立“先故事后设备”的创作共识</span></li>
+            <li><b>成长阶段</b><span>成电电影人组建固定剧组，纪录片方向开始成型</span></li>
+            <li><b>拓展阶段</b><span>作品进入校外展映，成电电影人开始尝试长片叙事</span></li>
+            <li><b>现在</b><span>成电电影人影视免费在线看，影像向所有观众开放</span></li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=80" alt="成电电影人在校园夜色中架设设备拍摄短片场景" loading="lazy">
+        </figure>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>36</b><span>部成电电影人影像作品</span></div>
+        <div class="stat"><b>12</b><span>个校园与城市取景地</span></div>
+        <div class="stat"><b>8.6万</b><span>次免费在线观看</span></div>
+        <div class="stat"><b>2016</b><span>成电电影人影像起点</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" class="bg-alt" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="worksTitle">成电电影人作品片单：免费在线看精选</h2>
+        <p>以下为成电电影人近年代表作品，按题材分类整理。点击标签可筛选，也可用关键词搜索片名与简介，找到想看的影像。所有作品均为成电电影人影视免费在线看内容，观看不收取费用。</p>
+      </div>
+
+      <div class="filter-bar">
+        <span class="label">题材筛选</span>
+        <button class="tag active" data-cat="all">全部</button>
+        <button class="tag" data-cat="剧情">剧情短片</button>
+        <button class="tag" data-cat="纪录">纪录影像</button>
+        <button class="tag" data-cat="实验">实验影像</button>
+        <button class="tag" data-cat="校园">校园记忆</button>
+        <div class="search-box">
+          <input type="search" id="workSearch" placeholder="搜索片名或简介" aria-label="搜索成电电影人作品">
+        </div>
+      </div>
+
+      <div class="grid" id="workGrid">
+
+        <article class="card" data-cat="剧情">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80" alt="成电电影人剧情短片湖畔来信的湖边取景画面" loading="lazy">
+            <span class="cat">剧情短片</span>
+          </div>
+          <div class="card-body">
+            <h3>湖畔来信</h3>
+            <p>一封没有寄出的信，把两个毕业季连在一起。成电电影人用克制的手持镜头，讲清水河畔一段没有说出口的告别。</p>
+            <div class="card-meta">
+              <span>18 分钟 · 2023</span>
+              <button class="like-btn" data-like="0">♡ <span>128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80" alt="成电电影人纪录片实验室的夜晚拍摄器材特写" loading="lazy">
+            <span class="cat">纪录影像</span>
+          </div>
+          <div class="card-body">
+            <h3>实验室的夜晚</h3>
+            <p>凌晨两点的实验室，还有人守着示波器。成电电影人记录下三段真实的科研日常，没有旁白，只有键盘与仪器的声音。</p>
+            <div class="card-meta">
+              <span>26 分钟 · 2024</span>
+              <button class="like-btn" data-like="0">♡ <span>96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="校园">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=800&q=80" alt="成电电影人拍摄的毕业季校园人群影像" loading="lazy">
+            <span class="cat">校园记忆</span>
+          </div>
+          <div class="card-body">
+            <h3>银杏落下的那天</h3>
+            <p>银杏叶铺满小径的十一月，成电电影人拍下四组毕业生的最后一天。影像温柔，不煽情，却让人想起自己的学校。</p>
+            <div class="card-meta">
+              <span>21 分钟 · 2025</span>
+              <button class="like-btn" data-like="0">♡ <span>203</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="实验">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80" alt="成电电影人实验影像城市信号的夜间霓虹与电路画面" loading="lazy">
+            <span class="cat">实验影像</span>
+          </div>
+          <div class="card-body">
+            <h3>城市信号</h3>
+            <p>把城市灯光转成音频波形，再让画面跟着频率呼吸。成电电影人用工程思维完成的一次影像实验。</p>
+            <div class="card-meta">
+              <span>9 分钟 · 2024</span>
+              <button class="like-btn" data-like="0">♡ <span>74</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=800&q=80" alt="成电电影人纪录影像食堂师傅的日常工作画面" loading="lazy">
+            <span class="cat">纪录影像</span>
+          </div>
+          <div class="card-body">
+            <h3>三号窗口</h3>
+            <p>成电电影人把镜头对准食堂三号窗口的师傅，记录一份早餐从五点开始的旅程，也记录校园里最容易被忽略的劳动者。</p>
+            <div class="card-meta">
+              <span>23 分钟 · 2023</span>
+              <button class="like-btn" data-like="0">♡ <span>151</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧情">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80" alt="成电电影人剧情短片毕业设计的办公室场景画面" loading="lazy">
+            <span class="cat">剧情短片</span>
+          </div>
+          <div class="card-body">
+            <h3>毕业设计</h3>
+            <p>一个做不出来的项目，一次通宵后的顿悟。成电电影人把竞赛、合作与妥协拍成一部轻喜剧，笑点里藏着真实的压力。</p>
+            <div class="card-meta">
+              <span>32 分钟 · 2025</span>
+              <button class="like-btn" data-like="0">♡ <span>188</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的成电电影人作品，换个关键词试试吧。</p>
+    </div>
+  </section>
+
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="storyTitle">创作故事：成电电影人如何完成一部短片</h2>
+        <p>成电电影人的影像之所以可信，是因为每一部作品都经历了完整工序。下面以纪录片《实验室的夜晚》为例，看看成电电影人从选题到成片的三个关键阶段。</p>
+      </div>
+      <div class="story-grid">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=900&q=80" alt="成电电影人剪辑室内进行影像后期制作" loading="lazy">
+        </figure>
+        <div class="story-text">
+          <h2>先蹲守，再开机</h2>
+          <p>《实验室的夜晚》开拍前，成电电影人的主创在实验室连续蹲守了十几天，只记录流程不拍摄。真正的摄影机进入现场后，拍摄时间被压缩到一周，但素材却异常扎实。成电电影人相信，纪录片的好坏往往在开机前就决定了一半。</p>
+          <p>后期阶段，成电电影人团队把声音设计放在与画面同等重要的位置。仪器提示音、键盘敲击声、走廊的脚步回声，这些细节构成实验室真实的氛围。为了让观众更好地理解，成电电影人在成片里保留了极少量字幕说明，其余全部交给画面。</p>
+          <p>成片上线后，成电电影人影视免费在线看的渠道开放，许多观众留言说看懂了科研生活里的沉默和平凡。这正是成电电影人最想得到的反馈。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="scenes" class="bg-alt" aria-labelledby="scenesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="scenesTitle">取景地图：成电电影人常去的影像坐标</h2>
+        <p>如果你喜欢成电电影人的影像，也许会对这些取景地感兴趣。它们既是校园与城市的日常空间，也是成电电影人反复回到的影像坐标。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=800&q=80" alt="成电电影人常取景的校园湖畔与倒影" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>清水河畔</h3>
+            <p>水面、桥与倒影是成电电影人最常用的构图素材，《湖畔来信》的多数镜头都取自这里。傍晚光线最好，适合拍长镜头。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80" alt="成电电影人取景的图书馆阅览空间" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>图书馆顶层</h3>
+            <p>成电电影人很少在这里拍对白，多数时候拍人。翻页、打哈欠、望向窗外，这些动作在安静的空间里格外有力量。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=800&q=80" alt="成电电影人拍摄城市夜景的街道与灯光" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>城市夜景街道</h3>
+            <p>实验影像《城市信号》的素材多来自这里。成电电影人喜欢在高架下等待车流，把城市的节奏收进镜头。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faqTitle">观看问答：关于成电电影人影视免费在线看</h2>
+        <p>以下是观众最常问的几个问题，帮助你更顺利地观看成电电影人的影像作品。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">成电电影人的作品真的可以免费在线看吗？</button>
+          <div class="faq-a"><p>可以。本页展示的成电电影人作品均以免责公益放映的形式开放观看，不收取费用，也不需要注册会员。成电电影人希望影像先被看见，再谈其他。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">成电电影人的作品适合哪些观众？</button>
+          <div class="faq-a"><p>适合对校园影像、纪录影像和青年创作感兴趣的观众，也适合想了解成电电影人创作方法的影视爱好者。部分作品含较长对话，建议佩戴耳机观看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">怎样找到特定题材的成电电影人作品？</button>
+          <div class="faq-a"><p>在作品片单区点击“剧情短片”“纪录影像”“实验影像”“校园记忆”等标签即可筛选，也可以在搜索框输入片名或简介中的关键词，快速定位想看的成电电影人作品。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">成电电影人后续还会更新作品吗？</button>
+          <div class="faq-a"><p>会。成电电影人保持每年两到三部新作的创作节奏，新片完成后会陆续加入免费在线看的片单。关注本页即可获得最新影像动态。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="talk" class="bg-alt" aria-labelledby="talkTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="talkTitle">观众留言：看完成电电影人之后</h2>
+        <p>影像的意义在观看中完成。这里收录部分观众观看成电电影人作品后的真实反馈，也欢迎你把本页分享给同样喜欢影像的朋友。</p>
+      </div>
+      <div class="comment-box">
+        <div class="comment-actions">
+          <button class="copy-btn" id="copyLink">复制本页链接</button>
+          <button class="copy-btn" id="shareBtn">分享给朋友</button>
+        </div>
+        <ul class="comment-list">
+          <li><b>林同学</b>：在《银杏落下的那天》里看到自己毕业那年的影子，成电电影人拍得很克制，但后劲很大。<span class="t">2026-11-18</span></li>
+          <li><b>周末观众</b>：本来只是随便点开，没想到《实验室的夜晚》看到最后。成电电影人把科研的日常拍出了温度。<span class="t">2026-11-25</span></li>
+          <li><b>影像爱好者</b>：成电电影人的实验影像很有想法，工程思维和影像语言的结合挺少见。已经收藏，会继续关注新片。<span class="t">2026-12-01</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>成电电影人</h3>
+        <p>成电电影人影像平台，汇集校园短片、纪录影像与实验影像，提供成电电影人影视免费在线看服务，让青年创作被更多人看见。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#about">关于影像</a></li>
+          <li><a href="#works">作品片单</a></li>
+          <li><a href="#story">创作故事</a></li>
+          <li><a href="#faq">观看问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <ul>
+          <li>成电电影人作品</li>
+          <li>影视免费在线看</li>
+          <li>校园影像短片</li>
+          <li>纪录影像放映</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2026 成电电影人影像平台 · 影像内容用于交流与展映 · 页面内容更新于 2026 年 12 月</p>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  // 标签筛选 + 搜索过滤
+  var tags = document.querySelectorAll('.tag');
+  var cards = document.querySelectorAll('#workGrid .card');
+  var search = document.getElementById('workSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (search.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentCat === 'all' || card.dataset.cat === currentCat;
+      var text = card.textContent.toLowerCase();
+      var textOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && textOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  tags.forEach(function(t){
+    t.addEventListener('click', function(){
+      tags.forEach(function(x){x.classList.remove('active');});
+      t.classList.add('active');
+      currentCat = t.dataset.cat;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  // 点赞数字变化
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numSpan = btn.querySelector('span');
+      var n = parseInt(numSpan.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      numSpan.textContent = liked ? n + 1 : n - 1;
+      btn.firstChild.textContent = liked ? '♥ ' : '♡ ';
+    });
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+  });
+
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'成电电影人影视免费在线看', url:window.location.href}).catch(function(){});
+    } else {
+      showToast('已生成分享提示，可复制链接发送给朋友');
+    }
+  });
+
+  // 回到顶部
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "成电电影人影像平台",
+  "alternateName": "成电电影人影视免费在线看",
+  "url": "https://example.com/chengdian-filmmakers",
+  "description": "成电电影人影视免费在线看平台，汇集成电电影人创作的短片、纪录片与实验影像作品。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "成电电影人",
+    "description": "由电子科技大学师生与校友组成的影像创作群体，持续创作校园与城市题材影像作品。"
+  }
+}
+</script>
+
+</body>
+</html>
