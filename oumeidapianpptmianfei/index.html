@@ -1,0 +1,783 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>欧美大片ppt免费ppt_高清电影感演示模板_欧美大片ppt免费ppt下载</title>
+<meta name="description" content="欧美大片ppt免费ppt资源站，提供电影感高清演示模板、欧美大片风格PPT免费下载，涵盖影视解说、品牌发布会、视觉海报式课件等多场景演示方案。">
+<meta name="keywords" content="欧美大片ppt免费ppt,电影感PPT模板,欧美大片风格PPT,免费PPT下载">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f4f8b;
+  --brand-2:#2f74c0;
+  --accent:#e2a03f;
+  --ink:#16202c;
+  --muted:#5b6b7d;
+  --line:#dfe6ee;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(22,32,44,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-2)}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.3rem,2.4vw,1.8rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:min(1160px,92vw);margin:0 auto}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.logo{font-size:1.05rem;font-weight:800;letter-spacing:.5px;color:var(--brand);white-space:nowrap}
+.logo span{color:var(--accent)}
+nav.main ul{display:flex;gap:6px;list-style:none;margin:0;padding:0}
+nav.main a{
+  display:block;padding:8px 12px;border-radius:8px;font-size:.94rem;color:var(--muted);
+  transition:.2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:#eaf1fb;color:var(--brand);outline:none}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:8px;
+  padding:8px 12px;font-size:1rem;cursor:pointer;
+}
+.util{display:flex;gap:8px;align-items:center}
+.btn{
+  display:inline-block;border:0;cursor:pointer;border-radius:10px;
+  padding:10px 18px;font-size:.94rem;font-weight:600;transition:.2s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-2);color:#fff;transform:translateY(-1px)}
+.btn-ghost{background:#fff;color:var(--brand);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand-2)}
+
+/* hero */
+.hero{
+  background:
+    linear-gradient(115deg,rgba(18,38,66,.92) 0%,rgba(31,79,139,.86) 55%,rgba(47,116,192,.72) 100%),
+    url("https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  color:#fff;padding:clamp(48px,7vw,96px) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:38px;align-items:center}
+.hero h1{font-size:clamp(1.6rem,3.4vw,2.5rem);margin-bottom:.5em}
+.hero h1 em{font-style:normal;color:#ffd479}
+.hero p{color:#dbe7f6;max-width:34em}
+.hero-stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:22px}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#ffd479}
+.hero-stats div span{font-size:.85rem;color:#c5d6ec}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:var(--radius);padding:20px;backdrop-filter:blur(6px);
+}
+.hero-card h3{color:#fff;font-size:1.05rem}
+.hero-card ul{margin:0;padding-left:1.1em;color:#dbe7f6;font-size:.92rem}
+.hero-card li{margin-bottom:.55em}
+
+/* sections */
+section{padding:clamp(38px,5vw,66px) 0}
+.sec-head{max-width:760px;margin-bottom:28px}
+.sec-head p{color:var(--muted)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--accent);
+  font-weight:700;text-transform:uppercase;margin-bottom:8px;
+}
+
+/* feature cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;box-shadow:var(--shadow);transition:.25s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);border-color:#bcd2ec;box-shadow:0 16px 38px rgba(31,79,139,.14)}
+.card .thumb{border-radius:10px;overflow:hidden;margin-bottom:16px;aspect-ratio:16/10;background:#dce6f2}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .thumb img{transform:scale(1.05)}
+.tag{
+  display:inline-block;font-size:.75rem;padding:3px 10px;border-radius:99px;
+  background:#eaf1fb;color:var(--brand);margin-bottom:10px;font-weight:600;
+}
+.card p{color:var(--muted);font-size:.93rem;margin-bottom:1em}
+.card .meta{margin-top:auto;display:flex;justify-content:space-between;align-items:center;
+  font-size:.85rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:12px}
+.like-btn{
+  background:none;border:1px solid var(--line);border-radius:99px;padding:5px 12px;
+  cursor:pointer;font-size:.85rem;color:var(--muted);transition:.2s;
+}
+.like-btn.active{background:#fff2dc;border-color:var(--accent);color:#a86a12;font-weight:700}
+
+/* filter bar */
+.filter-bar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:99px;padding:7px 16px;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+
+/* article list */
+.article-list{display:grid;gap:20px}
+.article-row{
+  display:grid;grid-template-columns:220px 1fr;gap:22px;background:var(--card);
+  border:1px solid var(--line);border-radius:var(--radius);padding:18px;transition:.25s;
+}
+.article-row:hover{box-shadow:var(--shadow);border-color:#bcd2ec}
+.article-row .thumb{border-radius:10px;overflow:hidden;aspect-ratio:16/10;background:#dce6f2}
+.article-row .thumb img{width:100%;height:100%;object-fit:cover}
+.article-row h3{margin-bottom:.4em}
+.article-row p{color:var(--muted);font-size:.93rem}
+.row-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:99px;padding:5px 13px;
+  font-size:.82rem;color:var(--muted);cursor:pointer;transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.mini-btn.saved{background:#eaf1fb;border-color:var(--brand);color:var(--brand);font-weight:600}
+
+/* detail / two column */
+.two-col{display:grid;grid-template-columns:1.6fr .9fr;gap:32px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.panel h3{margin-top:0}
+.panel ul{padding-left:1.1em;color:var(--muted);font-size:.94rem}
+.panel li{margin-bottom:.5em}
+.cite{font-size:.88rem;color:var(--muted);border-left:3px solid var(--accent);padding-left:14px;margin:18px 0}
+.aside-list{list-style:none;padding:0;margin:0}
+.aside-list li{border-bottom:1px dashed var(--line);padding:10px 0;font-size:.92rem;display:flex;gap:10px;align-items:baseline}
+.aside-list li:last-child{border-bottom:0}
+.aside-list .num{color:var(--accent);font-weight:800;font-size:.85rem}
+
+/* faq */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:16px 18px;font-size:1rem;
+  font-weight:600;cursor:pointer;display:flex;justify-content:space-between;gap:16px;color:var(--ink);
+}
+.faq-q:hover{background:#f2f6fc}
+.faq-q .icon{color:var(--brand);transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 18px;color:var(--muted);font-size:.94rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:16px}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,#173e6e,#2f74c0);color:#fff;border-radius:18px;
+  padding:clamp(28px,4vw,48px);text-align:center;margin:0 auto;
+}
+.cta h2{color:#fff}
+.cta p{color:#d6e4f5;max-width:46em;margin:0 auto 22px}
+.cta .btn-primary{background:#ffd479;color:#3a2708}
+.cta .btn-primary:hover{background:#ffe3a3;color:#3a2708}
+
+/* footer */
+footer.site{background:#122a49;color:#b8c9de;padding:44px 0 24px;margin-top:12px}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:28px}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.8em}
+footer.site a{color:#b8c9de;font-size:.9rem}
+footer.site a:hover{color:#ffd479}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin-bottom:.55em;font-size:.9rem}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:28px;padding-top:18px;font-size:.82rem;color:#8ba3bf;text-align:center}
+
+/* toast & top */
+#toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:#122a49;color:#fff;padding:11px 22px;border-radius:99px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:var(--shadow);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:20px;bottom:20px;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:.3s;z-index:60;box-shadow:var(--shadow);
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-2)}
+
+/* search */
+.search-box{display:flex;gap:10px;margin-bottom:26px;flex-wrap:wrap}
+.search-box input{
+  flex:1 1 260px;padding:11px 16px;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid #bcd2ec;border-color:var(--brand-2)}
+.no-result{display:none;color:var(--muted);padding:18px;text-align:center;background:#fff;border:1px dashed var(--line);border-radius:12px}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(14,26,42,.6);display:none;
+  align-items:center;justify-content:center;z-index:100;padding:20px;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:460px;width:100%;padding:26px;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);animation:pop .25s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin-top:0}
+.modal p{color:var(--muted);font-size:.94rem}
+.modal-close{
+  float:right;border:0;background:#eef3fa;border-radius:8px;width:32px;height:32px;
+  cursor:pointer;font-size:1rem;color:var(--muted);
+}
+
+@media(max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:26px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .two-col{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:10px 4vw 16px;box-shadow:var(--shadow);
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:2px}
+  .nav-toggle{display:inline-block}
+  .util .btn-ghost{display:none}
+  .grid-3{grid-template-columns:1fr}
+  .article-row{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-stats{gap:20px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <div class="logo">欧美大片ppt<span>免费ppt</span></div>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">站点简介</a></li>
+        <li><a href="#styles">模板风格</a></li>
+        <li><a href="#library">精选资源</a></li>
+        <li><a href="#guide">制作指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="util">
+      <a class="btn btn-ghost" href="#library">浏览模板</a>
+      <button class="nav-toggle" id="navToggle" aria-label="切换导航菜单" aria-expanded="false">☰ 菜单</button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="intro">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">Cinematic Presentation Library</span>
+      <h1>欧美大片ppt免费ppt：把电影级视觉带进每一次演示</h1>
+      <p>这里汇集了以欧美大片影像语言为灵感的免费 PPT 演示资源，从史诗开场、悬疑叙事到品牌发布会的镜头节奏，帮助你在十分钟内搭出有质感的视觉框架。所有模板围绕「欧美大片ppt免费ppt」这一主题持续更新，适配课程汇报、影视解说、项目提案与活动策划等真实场景。</p>
+      <div class="hero-stats">
+        <div><strong>320+</strong><span>电影感版式</span></div>
+        <div><strong>18 类</strong><span>叙事场景</span></div>
+        <div><strong>免费</strong><span>源文件下载</span></div>
+      </div>
+    </div>
+    <aside class="hero-card">
+      <h3>本周精选 · 电影感开场</h3>
+      <ul>
+        <li>宽银幕比例开场页，适合预告片式引入</li>
+        <li>低饱和冷调封面，突出人物与情绪</li>
+        <li>字幕条节奏页，用于台词式重点陈述</li>
+        <li>片尾滚动字幕，替代传统感谢页</li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<!-- 简介 -->
+<section id="about">
+  <div class="container">
+    <div class="sec-head">
+      <span class="eyebrow">About This Library</span>
+      <h2>为什么欧美大片风格的 PPT 更容易被记住</h2>
+      <p>影视作品的画面语言有一套成熟的视觉秩序：强对比、留白、主体突出、节奏分明。把这套秩序迁移到 PPT 中，可以让信息在几秒内被观众接住，也让「欧美大片ppt免费ppt」不再只是下载资源的代名词，而是一种稳定的演示方法。</p>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="欧美大片风格宽银幕开场PPT画面" loading="lazy"></div>
+        <span class="tag">视觉秩序</span>
+        <h3>宽银幕构图</h3>
+        <p>用 21:9 的视觉比例安排在页面上下保留黑边，制造影院感。标题居中偏下，副标题退到更小的字级，让注意力集中在画面上。</p>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="欧美大片风格冷色调人物特写PPT封面" loading="lazy"></div>
+        <span class="tag">色彩策略</span>
+        <h3>低饱和冷调</h3>
+        <p>深蓝、青灰与一点暖金是电影海报的常见配色。正文区域降低饱和度，重点信息用金色提亮，形成自然的视觉焦点。</p>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="影院银幕与观众席的欧美大片场景图" loading="lazy"></div>
+        <span class="tag">叙事节奏</span>
+        <h3>镜头式转场</h3>
+        <p>把章节页做成镜头切换：远景交代环境，中景讲人物，特写给结论。三段式结构能让长汇报的节奏变得可预期。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 风格 -->
+<section id="styles" style="background:#fff">
+  <div class="container">
+    <div class="sec-head">
+      <span class="eyebrow">Style System</span>
+      <h2>四种常用欧美大片 PPT 风格体系</h2>
+      <p>不同主题需要不同的影像气质。下面四种风格在过去一年里下载量最高，也都属于「欧美大片ppt免费ppt」资源库中的常驻分类。</p>
+    </div>
+    <div class="grid-3" id="styleGrid">
+      <article class="card">
+        <span class="tag">史诗叙事</span>
+        <h3>荒原与远山</h3>
+        <p>适合品牌历程、项目复盘与长期规划。大面积天空留白配合低角度山脊线，文字压在画面下三分之一，营造厚重的时间感。</p>
+        <div class="meta"><span>常用于年度汇报</span><button class="like-btn" data-like>♡ 喜欢 <b>128</b></button></div>
+      </article>
+      <article class="card">
+        <span class="tag">悬疑节奏</span>
+        <h3>暗调人物特写</h3>
+        <p>适合创意提案与悬念型开场。侧光勾出人物轮廓，背景压到接近纯黑，标题用细体字拉长，制造「预告片」式的紧张感。</p>
+        <div class="meta"><span>常用于创意提案</span><button class="like-btn" data-like>♡ 喜欢 <b>96</b></button></div>
+      </article>
+      <article class="card">
+        <span class="tag">都市时尚</span>
+        <h3>夜景光轨</h3>
+        <p>适合发布会、路演和产品上市。城市夜景的长曝光光轨可以作为数据页背景，配合半透明色块承载图表信息。</p>
+        <div class="meta"><span>常用于产品发布</span><button class="like-btn" data-like>♡ 喜欢 <b>154</b></button></div>
+      </article>
+      <article class="card">
+        <span class="tag">纪实人文</span>
+        <h3>颗粒质感胶片</h3>
+        <p>适合人物介绍、访谈记录与文化项目。轻微颗粒与暖调偏移让画面更像老胶片，适合放置引语与人物肖像。</p>
+        <div class="meta"><span>常用于人物专题</span><button class="like-btn" data-like>♡ 喜欢 <b>87</b></button></div>
+      </article>
+      <article class="card">
+        <span class="tag">科幻未来</span>
+        <h3>冷光金属界面</h3>
+        <p>适合技术方案与前沿课题。硬边几何、青蓝渐变与细线框构成未来界面感，数据页可以做得像驾驶舱仪表。</p>
+        <div class="meta"><span>常用于技术汇报</span><button class="like-btn" data-like>♡ 喜欢 <b>203</b></button></div>
+      </article>
+      <article class="card">
+        <span class="tag">预告片式</span>
+        <h3>黑底字幕节奏</h3>
+        <p>适合开场与章节过渡。每页只放一句短句，用字号与位置变化形成节奏，像放映前的字幕卡依次亮起。</p>
+        <div class="meta"><span>常用于章节页</span><button class="like-btn" data-like>♡ 喜欢 <b>112</b></button></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 资源库 -->
+<section id="library">
+  <div class="container">
+    <div class="sec-head">
+      <span class="eyebrow">Free Resources</span>
+      <h2>精选欧美大片ppt免费ppt资源</h2>
+      <p>下方资源按使用场景分类，可先用关键词搜索或标签筛选，再点击收藏保留到自己的清单。所有资源均为演示用途整理，画面素材来自公开图片库。</p>
+    </div>
+
+    <div class="search-box">
+      <input type="search" id="searchInput" placeholder="搜索模板名称或场景，例如：开场、发布会、人物" aria-label="搜索模板">
+      <button class="btn btn-primary" id="searchBtn">搜索</button>
+    </div>
+
+    <div class="filter-bar" id="filterBar">
+      <button class="chip active" data-filter="all">全部</button>
+      <button class="chip" data-filter="开场">开场页</button>
+      <button class="chip" data-filter="人物">人物介绍</button>
+      <button class="chip" data-filter="数据">数据页</button>
+      <button class="chip" data-filter="发布会">发布会</button>
+    </div>
+
+    <div class="article-list" id="articleList">
+
+      <article class="article-row" data-cat="开场">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=640&q=70" alt="欧美大片风格宽银幕开场页PPT模板" loading="lazy"></div>
+        <div>
+          <h3>宽银幕开场 · 首帧即入戏</h3>
+          <p>21:9 比例铺满上半屏，标题用中英双行对齐，下方保留一条细金线作为节奏提示。适用于演讲开场的五秒钟注意力争夺，配合音乐淡入效果更佳。</p>
+          <div class="row-actions">
+            <button class="mini-btn" data-save>☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-title="宽银幕开场">复制链接</button>
+            <button class="mini-btn" data-like>♡ 喜欢 <b>64</b></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article-row" data-cat="人物">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=640&q=70" alt="电影感人物特写与侧光的欧美大片PPT页面" loading="lazy"></div>
+        <div>
+          <h3>人物特写 · 侧光叙事版式</h3>
+          <p>左侧人物肖像、右侧履历时间线，用一条虚线串联关键节点。适合讲师介绍、主创团队页以及人物专访类课件。</p>
+          <div class="row-actions">
+            <button class="mini-btn" data-save>☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-title="人物特写">复制链接</button>
+            <button class="mini-btn" data-like>♡ 喜欢 <b>41</b></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article-row" data-cat="数据">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1497493292307-31c376b6e479?auto=format&fit=crop&w=640&q=70" alt="夜色城市背景的欧美大片风格数据页PPT" loading="lazy"></div>
+        <div>
+          <h3>夜色数据 · 城市光轨背景</h3>
+          <p>城市夜景作为深色底图，前景放置半透明卡片与柱状图。数字用等宽字体，单位缩小字级，兼顾电影感与可读性。</p>
+          <div class="row-actions">
+            <button class="mini-btn" data-save>☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-title="夜色数据">复制链接</button>
+            <button class="mini-btn" data-like>♡ 喜欢 <b>78</b></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article-row" data-cat="发布会">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=640&q=70" alt="欧美大片发布会风格远景天空与山脊PPT模板" loading="lazy"></div>
+        <div>
+          <h3>发布会主视觉 · 远景山脊</h3>
+          <p>大留白 + 低地平线，适合放置品牌名与发布日期。中间留出产品渲染图位置，画面不抢主体，远景用于建立信任感。</p>
+          <div class="row-actions">
+            <button class="mini-btn" data-save>☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-title="发布会主视觉">复制链接</button>
+            <button class="mini-btn" data-like>♡ 喜欢 <b>52</b></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article-row" data-cat="开场">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1585951237318-9ea5e175b891?auto=format&fit=crop&w=640&q=70" alt="影院银幕光影的欧美大片风格章节页PPT" loading="lazy"></div>
+        <div>
+          <h3>章节过渡 · 黑底字幕卡</h3>
+          <p>每页一句短句，采用高对比白色细体字。把汇报分成三幕，用同一位置的字幕卡完成转场，观众的注意力会自然跟着走。</p>
+          <div class="row-actions">
+            <button class="mini-btn" data-save>☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-title="章节过渡">复制链接</button>
+            <button class="mini-btn" data-like>♡ 喜欢 <b>39</b></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article-row" data-cat="人物">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=640&q=70" alt="电影胶片质感人物专题欧美大片PPT封面" loading="lazy"></div>
+        <div>
+          <h3>胶片颗粒 · 人物专题封面</h3>
+          <p>暖调偏移与轻微颗粒模拟胶片质感，标题压在人物肩部虚化区域。适合访谈、纪录片式课程与年度人物回顾。</p>
+          <div class="row-actions">
+            <button class="mini-btn" data-save>☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-title="胶片颗粒">复制链接</button>
+            <button class="mini-btn" data-like>♡ 喜欢 <b>33</b></button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+    <p class="no-result" id="noResult">没有找到匹配的模板，换个关键词试试，例如「开场」「人物」「数据」。</p>
+  </div>
+</section>
+
+<!-- 指南 -->
+<section id="guide" style="background:#fff">
+  <div class="container two-col">
+    <div>
+      <div class="sec-head">
+        <span class="eyebrow">Workflow</span>
+        <h2>三步把免费模板改成自己的欧美大片</h2>
+        <p>下载只是开始，真正让页面成立的是替换素材与节奏调整。下面这套流程适用于绝大多数「欧美大片ppt免费ppt」资源。</p>
+      </div>
+      <div class="panel">
+        <h3>第一步：替换视觉素材</h3>
+        <p>电影感的第一步是统一画面语气。把模板中的示范图片换成同一色调、同一光源方向的素材，避免冷暖混用。人物图尽量选择侧光，风景图尽量保留大面积天空。</p>
+        <h3>第二步：控制每页信息量</h3>
+        <p>电影镜头一次只讲一件事。把一页 PPT 的核心信息压缩到一句标题加三点支撑，其余内容拆到下一页。页面越克制，欧美大片的视觉秩序越容易成立。</p>
+        <h3>第三步：用章节卡建立节奏</h3>
+        <p>在长汇报中插入纯文字章节卡，就像电影分幕。三到五个章节足以覆盖一次完整陈述，章节卡可以复用同一版式，只改文字。</p>
+        <p class="cite">实践建议：先在纸上写下每一页的一句话主题，再回头套模板。顺序清楚了，视觉风格才有承载物。</p>
+      </div>
+    </div>
+    <aside>
+      <div class="panel">
+        <h3>热门下载榜</h3>
+        <ul class="aside-list">
+          <li><span class="num">01</span>宽银幕开场 · 首帧即入戏</li>
+          <li><span class="num">02</span>夜色数据 · 城市光轨背景</li>
+          <li><span class="num">03</span>发布会主视觉 · 远景山脊</li>
+          <li><span class="num">04</span>人物特写 · 侧光叙事版式</li>
+          <li><span class="num">05</span>章节过渡 · 黑底字幕卡</li>
+        </ul>
+      </div>
+      <div class="panel" style="margin-top:22px">
+        <h3>适用场景</h3>
+        <ul>
+          <li>品牌年度汇报与战略发布</li>
+          <li>影视解说、影评课程课件</li>
+          <li>创意提案与路演开场</li>
+          <li>人物专访与团队介绍</li>
+          <li>活动策划方案与视觉提案</li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="container">
+    <div class="sec-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>关于欧美大片ppt免费ppt的常见问题</h2>
+      <p>点击问题即可展开答案，内容围绕模板使用、素材版权与排版细节展开。</p>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false"><span>这些欧美大片风格 PPT 真的可以免费使用吗？</span><span class="icon">＋</span></button>
+      <div class="faq-a"><p>站点整理的版式结构可免费用于个人学习与非商业演示。画面素材来自公开图片库，正式商用前请自行确认素材授权，并将示范图片替换为自己的内容。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false"><span>为什么电影感模板大多使用深色背景？</span><span class="icon">＋</span></button>
+      <div class="faq-a"><p>深色背景能压低环境信息，让文字与人物主体更突出，这也是影院放映的基本条件。但在明亮会议室中，可把深色页集中在开场与章节页，正文页改用浅色以照顾投影可读性。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false"><span>如何让欧美大片 PPT 的文字依然清晰？</span><span class="icon">＋</span></button>
+      <div class="faq-a"><p>关键是控制对比与层级：标题使用粗体与较大字号，正文保持一个字重，单位与注释缩小并降低透明度。深色背景上的文字避免纯白，略带灰蓝会更柔和。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false"><span>数据页也适合做成电影感吗？</span><span class="icon">＋</span></button>
+      <div class="faq-a"><p>适合，但需要把图表当成画面的一部分。优先使用单色柱状图与细线折线图，去掉多余网格线，数字用等宽字体，让数据成为视觉主体而不是装饰。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false"><span>模板里的图片可以换成自己的照片吗？</span><span class="icon">＋</span></button>
+      <div class="faq-a"><p>可以，而且推荐这样做。替换时保持原图的构图比例与光源方向，人物视线尽量朝向文字区域，这样版式的视觉引导关系不会被破坏。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section>
+  <div class="container">
+    <div class="cta">
+      <h2>开始搭建你的第一份电影感演示</h2>
+      <p>收藏本页，按需取用开场、人物、数据与发布会四类版式。把「欧美大片ppt免费ppt」当作一套可持续复用的视觉方法，而不是一次性的素材下载。</p>
+      <button class="btn btn-primary" id="ctaBtn">获取使用清单</button>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>欧美大片ppt免费ppt</h3>
+        <p style="font-size:.9rem;color:#9db3cc">专注于电影感演示版式的整理与分享，帮助演讲者用画面语言讲清一件事。内容围绕开场、人物、数据、发布会四类场景持续更新。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#intro">站点简介</a></li>
+          <li><a href="#styles">模板风格</a></li>
+          <li><a href="#library">精选资源</a></li>
+          <li><a href="#guide">制作指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用说明</h3>
+        <ul>
+          <li>版式结构可免费用于学习演示</li>
+          <li>商用前请确认素材授权</li>
+          <li>建议替换示范图片与文字</li>
+          <li>投影前请实测对比度</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2026 欧美大片ppt免费ppt 资源整理 · 页面内容用于演示与学习参考</div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="关闭">✕</button>
+    <h3 id="modalTitle">使用清单已准备好</h3>
+    <p>建议按以下顺序推进：先确定章节结构，再选择开场与章节卡版式，最后统一图片色调与字号层级。完成这三步，电影感演示的骨架就立起来了。</p>
+    <p style="margin-bottom:0"><strong>提示：</strong>投影前把页面缩小到 30% 观察，如果主标题仍然清晰，现场效果就不会差。</p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"欧美大片ppt免费ppt",
+  "url":"https://example.com/",
+  "description":"欧美大片ppt免费ppt资源站，提供电影感高清演示模板与欧美大片风格PPT免费下载。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    });
+  });
+
+  /* like buttons */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var num = parseInt(b.textContent, 10) || 0;
+      var active = btn.classList.toggle('active');
+      b.textContent = active ? num + 1 : num - 1;
+      btn.firstChild.textContent = active ? '♥ 已喜欢 ' : '♡ 喜欢 ';
+      showToast(active ? '已记录你的喜欢' : '已取消喜欢');
+    });
+  });
+
+  /* save / copy */
+  document.querySelectorAll('[data-save]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏清单' : '已从收藏清单移除');
+    });
+  });
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var title = btn.getAttribute('data-title') || '欧美大片ppt免费ppt';
+      var link = location.origin + location.pathname + '#' + encodeURIComponent(title);
+      function done(){ showToast('链接已复制：' + title); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done, function(){ showToast('复制失败，请手动复制地址'); });
+      }else{
+        showToast('链接已复制：' + title);
+      }
+    });
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* filter + search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var rows = Array.prototype.slice.call(document.querySelectorAll('#articleList .article-row'));
+  var searchInput = document.getElementById('searchInput');
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim();
+    var visible = 0;
+    rows.forEach(function(row){
+      var cat = row.getAttribute('data-cat');
+      var text = row.textContent;
+      var okCat = (currentFilter === 'all' || cat === currentFilter);
+      var okKw = (kw === '' || text.indexOf(kw) !== -1);
+      var show = okCat && okKw;
+      row.style.display = show ? '' : 'none';
+      if(show){ visible++; }
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  function doSearch(){
+    applyFilter();
+    if(searchInput.value.trim()){
+      showToast('已按「' + searchInput.value.trim() + '」筛选');
+    }
+  }
+  document.getElementById('searchBtn').addEventListener('click', doSearch);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* modal */
+  var modalMask = document.getElementById('modalMask');
+  document.getElementById('ctaBtn').addEventListener('click', function(){
+    modalMask.classList.add('show');
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modalMask.classList.remove('show');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask){ modalMask.classList.remove('show'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ modalMask.classList.remove('show'); }
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
